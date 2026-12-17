@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Russian Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="subtitle">ДРЕВНЕРУСЬ</div>
+        <div>ЭКЗАМЕН • 2026</div>
+    </header>
+    <hr id="hrUnderHeader">
+    <div id="welcomePage">
+        <div id="unusualExam" class="subtitle">необычный экзамен</div>
+        <h1>ЕГЭ по древнерусскому языку</h1>
+        <div class="addText">16 заданий • 1 древний язык • 0 шансов угадать наугад</div>
+        <hr id="welcomeHr">
+        <div>Проверь, кто ты: древний рус или ящер?</div>
+        <button id="buttonStartExam">начать экзамен</button>
+        <div id="explanation" class="addText">16 заданий  /  Примерное время прохождения 10-20 минут</div>
+    </div>
+    <div id="gamePage">
+        <div id="navigationQuestionContainer">
+            <div id="titleNavigation">
+                <div>навигация</div>
+            </div>
+            <div id="questionNumberContainer">
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button>10</button>
+                <button>11</button>
+                <button>12</button>
+                <button>13</button>
+                <button>14</button>
+                <button>15</button>
+                <button>16</button>
+            </div>
+        </div>
+        <div id="mainBlockQuestionContainer">
+            <h2 class="numberQuestion">№1</h2>
+            <div class="addText" id="questionDescription"></div>
+            <div id="questionText">
+            </div>
+            <div id="answersContainer">
+                <div class="answer"><span>1:</span></div>
+                <div class="answer"><span>2:</span></div>
+                <div class="answer"><span>3:</span></div>
+                <div class="answer"><span>4:</span></div>
+                <div class="answer"><span>5:</span></div>
+            </div>
+            <input id="answerInput" type="text" placeholder="Введи ответ" autocomplete="off">
+            <div class="statusAnswer">
+                <div id="receivedContainer">Получено баллов: <b id="pointsReceived">0 из 1</b></div>
+                <div id="rightAnswerContainer">Правильный ответ: <b id="rightAnswer">А</b></div> 
+            </div>
+
+        </div>
+        <div id="navigationButtonsContainer">
+            <button id="buttonPreviousQuestion">Назад</button>
+            <button id="buttonFinishExam">завершить экзамен</button>
+            <button id="buttonNextQuestion">Дальше</button>
+        </div>
+    </div>
+    <div id="resultPage">
+        <h3 id="examPassed">экзамен завершён</h3>
+        <div id="totalResult">
+            <div id="Points"></div>
+            <div id="pointTitle" class="addText">баллов</div>
+            <hr>
+            <div id="firstPoints" class="addText"></div>
+            <div id="statusExam">князь доволен вами</div>
+        </div>
+        <h4 id="examReview">Разбор экзамена</h4>
+        <div class="addText">Посмотри, на какие задания ответил верно, а на какие нет</div>
+        <div id="buttonsReviewContainer">
+            <button id="recapButton">Посмотреть ошибки</button>
+            <button id="replayButton">Пройти ещё раз</button>
+        </div>
+        <div id="boostyContainer">
+            <button id="boostyButton">BOOSTY</button>
+            <div class="addText">Если вам понравился проект, можете поддержать меня на бусти! буду очень рад любому донату</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
